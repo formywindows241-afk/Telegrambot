@@ -31,7 +31,7 @@ def register_workshops_handler(bot: TeleBot):
         user_data.pop(message.from_user.id, None)
         bot.send_message(
             message.chat.id,
-            "🟢 رویدادهای فعال انجمن\\n\\n"
+            "🟢 رویدادهای فعال انجمن\n\n"
             "لطفاً رویداد موردنظر خود را انتخاب کنید:",
             reply_markup=active_events_menu()
         )
