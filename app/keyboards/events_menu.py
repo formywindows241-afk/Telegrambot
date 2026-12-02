@@ -3,7 +3,7 @@ from telebot.types import ReplyKeyboardMarkup, KeyboardButton
 
 ACTIVE_EVENTS = [
     "💻 سیری در جهان کامپیوتر | فصل دوم، جلسه چهارم",
-    "🖼 بوتکمپ پردازش تصویر کاربردی",
+    # "🖼 بوتکمپ پردازش تصویر کاربردی",
 ]
 
 
